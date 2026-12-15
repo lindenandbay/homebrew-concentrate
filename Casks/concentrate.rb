@@ -1,6 +1,6 @@
 cask "concentrate" do
-  version "1.0.0"
-  sha256 "47a4289403d678647f8e41f80e5191ffd28e13262e714741fbf7cecc90a84fdc"
+  version "1.0.1"
+  sha256 "3f054b8abf6301b2443943f7f78d483edb82b1a9eff67438f3882c465f9b861d"
 
   url "https://heyconcentrate.com/download/releases/Concentrate-#{version}.dmg"
   name "Concentrate"
