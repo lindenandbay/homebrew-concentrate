@@ -3,7 +3,7 @@
 Install Concentrate, the focus timer and day planner for Mac (https://heyconcentrate.com):
 
 ```
-brew install --cask lindenandbay/concentrate/concentrate
+brew install lindenandbay/concentrate/concentrate
 ```
 
 It needs an Apple Silicon Mac with macOS 15 or later. Concentrate updates itself, so `brew upgrade` leaves it alone.
